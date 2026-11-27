@@ -17,7 +17,8 @@ sand and oak planks, worked out from the game's blending, pixel for pixel.*
 
 1. Get the pack from [Modrinth](https://modrinth.com/resourcepack/bedrock-breaking-animation): in
    the Modrinth App search for **Bedrock Breaking Animation** and click **Install**, or download
-   the `.zip` and put it, still zipped, in the profile's `resourcepacks` folder.
+   the `.zip` from Modrinth or [Releases](https://github.com/EnderNoch/Bedrock-Breaking-Animation/releases/latest)
+   and put it, still zipped, in the profile's `resourcepacks` folder.
 2. In the game: **Options → Resource Packs**, move **Bedrock Breaking Animation** to the
    right-hand list and click **Done**.
 
@@ -66,8 +67,9 @@ Bedrock Edition: ciemne, wyraźne rysy wcięte w blok zamiast łagodniejszych p�
 przy okazji rozjaśniają część bloku.
 
 Instalacja: pobierz paczkę z [Modrinth](https://modrinth.com/resourcepack/bedrock-breaking-animation)
-(w Modrinth App wyszukaj **Bedrock Breaking Animation** i kliknij **Install** albo wrzuć pobrany
-`.zip`, bez rozpakowywania, do folderu `resourcepacks`), a potem w grze **Opcje → Paczki zasobów**,
+(w Modrinth App wyszukaj **Bedrock Breaking Animation** i kliknij **Install** albo wrzuć `.zip`
+pobrany z Modrinth albo z [Releases](https://github.com/EnderNoch/Bedrock-Breaking-Animation/releases/latest),
+bez rozpakowywania, do folderu `resourcepacks`), a potem w grze **Opcje → Paczki zasobów**,
 przenieś **Bedrock Breaking Animation** na prawą listę i kliknij **Gotowe**.
 
 - **Obrazki pęknięć są w obu edycjach te same** — różni się mieszanie z blokiem: Java mnoży kolor
