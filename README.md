@@ -66,24 +66,56 @@ Paczka zasobów do Minecraft Java Edition 26.3, która rysuje pęknięcia na nis
 Bedrock Edition: ciemne, wyraźne rysy wcięte w blok zamiast łagodniejszych pęknięć z Javy, które
 przy okazji rozjaśniają część bloku.
 
-Instalacja: pobierz paczkę z [Modrinth](https://modrinth.com/resourcepack/bedrock-breaking-animation)
-(w Modrinth App wyszukaj **Bedrock Breaking Animation** i kliknij **Install** albo wrzuć `.zip`
-pobrany z Modrinth albo z [Releases](https://github.com/EnderNoch/Bedrock-Breaking-Animation/releases/latest),
-bez rozpakowywania, do folderu `resourcepacks`), a potem w grze **Opcje → Paczki zasobów**,
-przenieś **Bedrock Breaking Animation** na prawą listę i kliknij **Gotowe**.
+<p><img src="icon.png" width="128" alt="Ikona Bedrock Breaking Animation"></p>
 
-- **Obrazki pęknięć są w obu edycjach te same** — różni się mieszanie z blokiem: Java mnoży kolor
-  bloku przez podwojoną szarość pęknięcia, więc jasne części rozjaśniają blok, a Bedrock mnoży raz,
-  więc każda część pęknięcia go przyciemnia. Mojang ma to jako
+![Etapy niszczenia 2, 5 i 8 na kamieniu, ziemi, piasku i dębowych deskach: po lewej zwykła Java, po prawej ta paczka](images/comparison.png)
+
+*Po lewej zwykła Java. Po prawej z tą paczką, tak samo jak w Bedrocku. Etapy 2, 5 i 8 na kamieniu,
+ziemi, piasku i dębowych deskach, wyliczone z mieszania kolorów w grze co do piksela.*
+
+### Instalacja
+
+1. Pobierz paczkę z [Modrinth](https://modrinth.com/resourcepack/bedrock-breaking-animation): w
+   Modrinth App wyszukaj **Bedrock Breaking Animation** i kliknij **Install** albo pobierz plik
+   `.zip` z Modrinth lub z [Releases](https://github.com/EnderNoch/Bedrock-Breaking-Animation/releases/latest)
+   i wrzuć go, bez rozpakowywania, do folderu `resourcepacks` profilu.
+2. W grze: **Opcje → Paczki zasobów**, przenieś **Bedrock Breaking Animation** na prawą listę i
+   kliknij **Gotowe**.
+
+### Dobrze wiedzieć
+
+- **Obrazki pęknięć są w obu edycjach takie same.** Bedrock i Java mają identyczne tekstury
+  `destroy_stage` (pliki na Minecraft Wiki nazywają się „JE2 BE2” i zgadzają się z klientem 26.3
+  bajt w bajt). Różni się mieszanie: Java mnoży blok przez podwojoną szarość pęknięcia, więc jasne
+  części pęknięcia rozjaśniają blok, a Bedrock mnoży przez szarość raz, więc każda część pęknięcia
+  go przyciemnia. Mojang ma to zgłoszone jako
   [MCPE-46176](https://bugs.mojang.com/browse/MCPE/issues/MCPE-46176).
-- **Paczka zmniejsza szarości o połowę**, więc podwojenie w Javie daje wynik z Bedrocka: ciemne
-  piksele zostawiają 24% koloru bloku, jasne 61%, z dokładnością do pół procenta.
-- **Działa też z opcją Ulepszona przejrzystość** — 26.3 rysuje wtedy osobny zestaw pęknięć
-  (`destroy_oit_stage`); paczka podmienia go na czarne pęknięcia o pasującej nieprzezroczystości.
-- **Sama animacja się nie zmienia** — dziesięć etapów, te same kształty i tempo, inne jest tylko
-  cieniowanie.
-- **Inne paczki zmieniające pęknięcia** wygrywają tylko, gdy są wyżej na liście.
+- **Paczka zmniejsza szarości o połowę.** Podwojenie w Javie daje wtedy wynik z Bedrocka: ciemne
+  piksele pęknięcia zostawiają 24% koloru bloku, a jasne 61%, tak samo jak w Bedrocku z
+  dokładnością do pół procenta.
+- **Opcja Ulepszona przejrzystość też jest obsłużona.** Gdy jest włączona, 26.3 rysuje drugi zestaw
+  pęknięć (`destroy_oit_stage`) ze zwykłą przezroczystością; paczka podmienia go na czarne
+  pęknięcia o pasującej nieprzezroczystości, więc przy obu ustawieniach wygląda to tak samo.
+- **Sama animacja się nie zmienia.** Dziesięć etapów, te same kształty pęknięć i to samo tempo;
+  zmienia się tylko cieniowanie.
+- **Inne paczki, które zmieniają pęknięcia**, wygrywają tylko wtedy, gdy są nad tą paczką na liście.
 
-Skrypty, konfiguracja i obrazki w README na licencji MIT; tekstury pęknięć powstały z tekstur
-Minecrafta, które należą do Mojang. To nie jest oficjalny produkt Minecraft; nie jest zatwierdzony
-przez Mojang ani Microsoft ani z nimi powiązany.
+### Budowanie
+
+```
+python3 tools/make_textures.py ścieżka/do/26.3.jar
+./publish.sh build
+```
+
+Pierwsza linia robi tekstury, ikonę i obrazek porównania z pliku jar klienta vanilli. Plik zip
+ląduje w `dist/`. `./publish.sh` bez `build` wysyła go też na Modrinth jako wersję z pliku
+`VERSION` (najpierw ustaw `CHANGELOG="co się zmieniło"`); token jest czytany z `MODRINTH_TOKEN`, a
+jeśli go nie ma, z `~/.config/modrinth/token`.
+
+### Licencja
+
+Skrypty, konfiguracja paczki i obrazki w README są na licencji MIT, zobacz [LICENSE](LICENSE).
+Tekstury pęknięć powstały z tekstur samego Minecrafta, które należą do Mojang.
+
+To nie jest oficjalny produkt Minecraft. Nie jest zatwierdzony przez Mojang ani Microsoft ani z
+nimi powiązany.
