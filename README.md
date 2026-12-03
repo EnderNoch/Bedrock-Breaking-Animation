@@ -4,7 +4,7 @@ A resource pack for Minecraft Java Edition 26.3 that draws the cracks on a block
 the way Bedrock Edition does: dark, solid cracks that cut into the block, instead of Java's softer
 cracks that also lighten parts of the block.
 
-*[Po polsku niżej.](#po-polsku)*
+*[Po polsku niżej.](#user-content-po-polsku)*
 
 <p><img src="icon.png" width="128" alt="Bedrock Breaking Animation icon"></p>
 
