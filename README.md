@@ -62,6 +62,8 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 ## Po polsku
 
+*[In English above.](#user-content-bedrock-breaking-animation)*
+
 Paczka zasobów do Minecraft Java Edition 26.3, która rysuje pęknięcia na niszczonym bloku tak jak
 Bedrock Edition: ciemne, wyraźne rysy wcięte w blok zamiast łagodniejszych pęknięć z Javy, które
 przy okazji rozjaśniają część bloku.
