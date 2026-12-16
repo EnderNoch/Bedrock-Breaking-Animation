@@ -6,7 +6,7 @@ set -euo pipefail
 cd "${0:A:h}"
 
 PROJECT=bedrock-breaking-animation
-GAME_VERSION=26.3
+GAME_VERSION=26.4
 VERSION=$(<VERSION)
 ZIP="dist/Bedrock-Breaking-Animation-$VERSION.zip"
 

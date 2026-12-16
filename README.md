@@ -1,6 +1,6 @@
 # Bedrock Breaking Animation
 
-A resource pack for Minecraft Java Edition 26.3 that draws the cracks on a block you are breaking
+A resource pack for Minecraft Java Edition 26.4 that draws the cracks on a block you are breaking
 the way Bedrock Edition does: dark, solid cracks that cut into the block, instead of Java's softer
 cracks that also lighten parts of the block.
 
@@ -25,14 +25,14 @@ sand and oak planks, worked out from the game's blending, pixel for pixel.*
 ## Good to know
 
 - **The crack pictures are the same in both editions.** Bedrock and Java ship identical
-  `destroy_stage` textures (the Minecraft Wiki files are named "JE2 BE2", and they match the 26.3
+  `destroy_stage` textures (the Minecraft Wiki files are named "JE2 BE2", and they match the 26.4
   client byte for byte). What differs is the blending: Java multiplies the block by twice the
   crack's grey, so the light parts of a crack brighten the block, while Bedrock multiplies by the
   grey once, so every part of a crack darkens it. Mojang tracks this as
   [MCPE-46176](https://bugs.mojang.com/browse/MCPE/issues/MCPE-46176).
 - **The pack halves the greys.** Java's doubling then lands on Bedrock's result: dark crack pixels
   keep 24% of the block's colour and light ones 61%, the same as Bedrock to within half a percent.
-- **Improved Transparency is covered too.** With that option on, 26.3 draws a second set of
+- **Improved Transparency is covered too.** With that option on, the game draws a second set of
   cracks (`destroy_oit_stage`) with ordinary transparency; the pack replaces those with black
   cracks at the matching opacity, so both settings look the same.
 - **The animation itself is unchanged.** Ten stages, the same crack shapes and timing; only the
@@ -42,7 +42,7 @@ sand and oak planks, worked out from the game's blending, pixel for pixel.*
 ## Building
 
 ```
-python3 tools/make_textures.py path/to/26.3.jar
+python3 tools/make_textures.py path/to/26.4.jar
 ./publish.sh build
 ```
 
@@ -64,7 +64,7 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 *[In English above.](#user-content-bedrock-breaking-animation)*
 
-Paczka zasobów do Minecraft Java Edition 26.3, która rysuje pęknięcia na niszczonym bloku tak jak
+Paczka zasobów do Minecraft Java Edition 26.4, która rysuje pęknięcia na niszczonym bloku tak jak
 Bedrock Edition: ciemne, wyraźne rysy wcięte w blok zamiast łagodniejszych pęknięć z Javy, które
 przy okazji rozjaśniają część bloku.
 
@@ -87,7 +87,7 @@ ziemi, piasku i dębowych deskach, wyliczone z mieszania kolorów w grze co do p
 ### Dobrze wiedzieć
 
 - **Obrazki pęknięć są w obu edycjach takie same.** Bedrock i Java mają identyczne tekstury
-  `destroy_stage` (pliki na Minecraft Wiki nazywają się „JE2 BE2” i zgadzają się z klientem 26.3
+  `destroy_stage` (pliki na Minecraft Wiki nazywają się „JE2 BE2” i zgadzają się z klientem 26.4
   bajt w bajt). Różni się mieszanie: Java mnoży blok przez podwojoną szarość pęknięcia, więc jasne
   części pęknięcia rozjaśniają blok, a Bedrock mnoży przez szarość raz, więc każda część pęknięcia
   go przyciemnia. Mojang ma to zgłoszone jako
@@ -95,7 +95,7 @@ ziemi, piasku i dębowych deskach, wyliczone z mieszania kolorów w grze co do p
 - **Paczka zmniejsza szarości o połowę.** Podwojenie w Javie daje wtedy wynik z Bedrocka: ciemne
   piksele pęknięcia zostawiają 24% koloru bloku, a jasne 61%, tak samo jak w Bedrocku z
   dokładnością do pół procenta.
-- **Opcja Ulepszona przejrzystość też jest obsłużona.** Gdy jest włączona, 26.3 rysuje drugi zestaw
+- **Opcja Ulepszona przejrzystość też jest obsłużona.** Gdy jest włączona, gra rysuje drugi zestaw
   pęknięć (`destroy_oit_stage`) ze zwykłą przezroczystością; paczka podmienia go na czarne
   pęknięcia o pasującej nieprzezroczystości, więc przy obu ustawieniach wygląda to tak samo.
 - **Sama animacja się nie zmienia.** Dziesięć etapów, te same kształty pęknięć i to samo tempo;
@@ -105,7 +105,7 @@ ziemi, piasku i dębowych deskach, wyliczone z mieszania kolorów w grze co do p
 ### Budowanie
 
 ```
-python3 tools/make_textures.py ścieżka/do/26.3.jar
+python3 tools/make_textures.py ścieżka/do/26.4.jar
 ./publish.sh build
 ```
 
